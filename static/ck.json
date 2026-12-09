@@ -1,0 +1,15 @@
+{
+	"slug": "film-ideas",
+	"name": "Film Ideas",
+	"version": "1.0.0",
+	"blurb": "Short notes on film and music video concepts, character sketches and scene images.",
+	"repo": "wolfwdavid/ck-film-ideas",
+	"live": "https://wolfwdavid.github.io/ck-film-ideas/",
+	"data": {
+		"kind": "collection",
+		"notes": 8,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
